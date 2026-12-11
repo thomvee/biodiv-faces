@@ -1,0 +1,8 @@
+{
+  "name": "wild",
+  "label": "Wild",
+  "description": "Flat geometric portraits of animals, plants, fungi and other organisms.",
+  "palette": ["#0D8040", "#A2C93A", "#965526", "#58585A"],
+  "paletteNames": ["deep green", "lime green", "earthy brown", "charcoal grey"],
+  "backgrounds": ["#FBF6EA", "#F4E9DC", "#EDF1F2", "#E6F0F5", "#F7E8E4", "#EFEDE8"]
+}
