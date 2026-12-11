@@ -11,7 +11,7 @@ abstract shapes, and works as a near drop-in replacement for
 [boring-avatars](https://github.com/boringdesigners/boring-avatars).
 
 - **Deterministic.** The same name always gives the same avatar. Nothing is stored and there are no network requests.
-- **Inline SVG.** About 12 KB gzipped for the default set of 52 faces, with no runtime dependencies.
+- **Inline SVG.** About 18 KB gzipped for the default set of 97 faces, with no runtime dependencies.
 - **Recolourable.** Faces use palette slots, so a portal can apply its own brand colours.
 - **Extendable.** You can add, redraw or remove faces without reshuffling everyone's avatar (see [How names map to faces](#how-names-map-to-faces)).
 - **React component or plain string.** The `biodiv-faces/core` entry has no React dependency, so it works on servers and in emails.
@@ -78,8 +78,9 @@ drop it or pass four colours that suit the faces.
 
 ## The default set: `wild`
 
-Fifty-two flat, geometric organisms: mammals, birds, reptiles and amphibians,
-arthropods, fish, molluscs, fungi and lichens, plants, and others.
+Ninety-seven flat, geometric organisms: mammals, birds, reptiles and amphibians,
+arthropods, crustaceans, fish, molluscs, corals, sponges and echinoderms, fungi
+and lichens, plants, and others.
 
 | Slot | Colour    | Role |
 | ---- | --------- | ---- |
@@ -89,7 +90,7 @@ arthropods, fish, molluscs, fungi and lichens, plants, and others.
 | 3    | `#58585A` | charcoal grey |
 
 Each name also gets one of six pale backgrounds, and may be mirrored. Together
-that gives 52 × 6 × 2 = 624 combinations.
+that gives 97 × 6 × 2 = 1,164 combinations.
 
 ## How names map to faces
 
