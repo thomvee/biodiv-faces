@@ -4,6 +4,8 @@ Nature-themed SVG avatars generated from a name. Give it a user name, email or
 id, and it always draws the same face: an animal, plant, fungus or other
 organism on a soft background.
 
+**[Try the playground →](https://thomvee.github.io/biodiv-faces/)**
+
 It's built for biodiversity portals that want something more fitting than
 abstract shapes, and works as a near drop-in replacement for
 [boring-avatars](https://github.com/boringdesigners/boring-avatars).
